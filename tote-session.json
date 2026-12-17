@@ -1,0 +1,22 @@
+[
+  {
+    "command": "node tote-run.mjs input",
+    "stdout": "Tote     Bin      SKU       Qty    Note\nT-01     B-04     INK-2     1      Gift\nT-02     A-03     PEN-7     3      Rush\nT-01     A-03     PEN-7     2      Gift\n"
+  },
+  {
+    "command": "node tote-run.mjs pickrun",
+    "stdout": "A-03 | T-01 | PEN-7 x 2\nA-03 | T-02 | PEN-7 x 3\nB-04 | T-01 | INK-2 x 1\n"
+  },
+  {
+    "command": "node tote-run.mjs packrun",
+    "stdout": "T-01 | A-03 | PEN-7 x 2\nT-01 | B-04 | INK-2 x 1\nT-02 | A-03 | PEN-7 x 3\n"
+  },
+  {
+    "command": "node tote-run.mjs invalid",
+    "stdout": "Tote     Bin      SKU       Qty    Note\nT-01     B-04     INK-2     1      Gift\nT-02     A-03     PEN-7     0      Rush\nT-01     A-03     PEN-7     2      Gift\n\nSTOP | Check every row and the tab-separated Tote, Bin, SKU, Qty header.\n"
+  },
+  {
+    "command": "node tote-run.mjs test",
+    "stdout": "Self-signature and file hashes   verified\nExamples in the pack             26/26 passed\nIndependent comparisons          6040/6040 matched\nBatch results                    2084 lists, 3956 stops\n"
+  }
+]
